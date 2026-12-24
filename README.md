@@ -5,9 +5,13 @@ YouTube: https://www.youtube.com/@rameezimdad (Subscribe for more!)
 -->
 # RS Pharmacy: Desktop Pharmacy Software for Windows
 
-Installer downloads for RS Pharmacy. The first version is not out yet.
+Installer downloads for RS Pharmacy.
 
-When it is, go to **Releases** and download **`RS-Pharmacy-Setup-x.y.z.exe`**.
+Go to **Releases** and download **`RS-Pharmacy-Setup-x.y.z.exe`**, run it and click Install. The database engine, the print runtime and .NET are inside the installer.
+
+- Windows 10 or 11 (64-bit)
+- First start: press Activate for the 7-day free trial, or enter your licence key
+- About the software: https://rameezscripts.com/rs-pharmacy.php
 
 ## Let's Work Together
 
